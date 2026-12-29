@@ -1,0 +1,100 @@
+{
+  "sheet": {
+    "gaps": [
+      [
+        0,
+        4000
+      ],
+      [
+        6000,
+        8800
+      ]
+    ],
+    "cues": [
+      {
+        "from": 0,
+        "to": 4000,
+        "scene": "A courier in a blue hat opens the gate.",
+        "focus": "The courier opens the gate.",
+        "priority": 2
+      },
+      {
+        "from": 500,
+        "to": 4000,
+        "scene": "A red bicycle rolls through the gate.",
+        "focus": "A bicycle rolls through the gate.",
+        "priority": 8
+      },
+      {
+        "from": 4000,
+        "to": 8800,
+        "scene": "A child waves from the path.",
+        "focus": "The child waves.",
+        "priority": 3
+      }
+    ]
+  },
+  "takes": [
+    [
+      {
+        "line": "A courier in a blue hat opens the gate.",
+        "ms": 2300
+      },
+      {
+        "line": "The courier opens the gate.",
+        "ms": 1600
+      }
+    ],
+    [
+      {
+        "line": "A red bicycle rolls through the gate.",
+        "ms": 2400
+      },
+      {
+        "line": "A bike rolls through the gate.",
+        "ms": 1700
+      }
+    ],
+    [
+      {
+        "line": "A child waves from the path.",
+        "ms": 2200
+      },
+      {
+        "line": "The child waves.",
+        "ms": 1300
+      }
+    ]
+  ],
+  "labels": {
+    "c0t0": "OK",
+    "c0t1": "OK",
+    "c1t0": "OK",
+    "c1t1": "OK",
+    "c2t0": "OK",
+    "c2t1": "OK"
+  },
+  "expected": {
+    "decision": "READY",
+    "points": 11,
+    "takes": [
+      1,
+      0,
+      0
+    ],
+    "slots": [
+      [
+        0,
+        1600
+      ],
+      [
+        1600,
+        4000
+      ],
+      [
+        6000,
+        8200
+      ]
+    ]
+  }
+}

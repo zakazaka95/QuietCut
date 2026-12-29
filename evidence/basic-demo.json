@@ -1,0 +1,489 @@
+{
+  "chainId": 61997,
+  "testnetOnly": true,
+  "transactionValue": "0",
+  "scope": "One two-account walkthrough per contract using the public example.json fixture.",
+  "name": "QuietCut",
+  "sourceFile": "quietcut/QuietCut.py",
+  "transactions": {
+    "deployment": {
+      "hash": "0x7855d8a2d373f816f1fdbeaba26b7bc1fae5c6e9e6c6ce49e4f6388c74b9bf74",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x7855d8a2d373f816f1fdbeaba26b7bc1fae5c6e9e6c6ce49e4f6388c74b9bf74",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "open_mix": {
+      "hash": "0xe322c980fb56a670b7071fc547d7b8697461cf298e3b918c4e5a32981d136568",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xe322c980fb56a670b7071fc547d7b8697461cf298e3b918c4e5a32981d136568",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "submit_takes": {
+      "hash": "0x2dac27a61478d815db5ad9610bbbc30e598db2e44e364b2915cb895a4bb20b2e",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x2dac27a61478d815db5ad9610bbbc30e598db2e44e364b2915cb895a4bb20b2e",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "approve": {
+      "hash": "0x7ddf0bb1d138da25a2a1ffe4eca6c7d68836f52e354b26e7dbe37a54a2db6b34",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x7ddf0bb1d138da25a2a1ffe4eca6c7d68836f52e354b26e7dbe37a54a2db6b34",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    }
+  },
+  "state": "COMPLETE",
+  "basicPathSuccessful": true,
+  "address": "0x1857c3D89f51AD0560909d96d4AaC42Dd28FC6a4",
+  "contractAddress": "0x1857c3D89f51AD0560909d96d4AaC42Dd28FC6a4",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0x1857c3D89f51AD0560909d96d4AaC42Dd28FC6a4",
+  "sourceSha256": "16ebb62afcf4c8b0b53535d58efd5ab5d2732db362bd1a14f8fd4f72e84d0cba",
+  "deployedSourceNormalizedSha256": "b5cb9f49c20f8142cbab4c981511132798d7206cb5b3bb21983a1eda84b3def4",
+  "deploymentTxHash": "0x7855d8a2d373f816f1fdbeaba26b7bc1fae5c6e9e6c6ce49e4f6388c74b9bf74",
+  "isolatedTestOwner": "0x592852DA400e851E9a32e09B568eBC351E44FD09",
+  "isolatedPeer": "0xF477712D7CA1d1DD55f5FE6062Bb1505d14b4849",
+  "deployedSourceVerified": true,
+  "matchingDeployedSource": true,
+  "proofRelativeDirectory": "quietcut",
+  "open_mix": {
+    "brief": {
+      "chain": 61997,
+      "contract": "0x1857c3d89f51ad0560909d96d4aac42dd28fc6a4",
+      "id": 0,
+      "owner": "0x592852da400e851e9a32e09b568ebc351e44fd09",
+      "peer": "0xf477712d7ca1d1dd55f5fe6062bb1505d14b4849",
+      "schema": "QuietCut/1",
+      "sheet": {
+        "cues": [
+          {
+            "focus": "The courier opens the gate.",
+            "from": 0,
+            "priority": 2,
+            "scene": "A courier in a blue hat opens the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "A bicycle rolls through the gate.",
+            "from": 500,
+            "priority": 8,
+            "scene": "A red bicycle rolls through the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "The child waves.",
+            "from": 4000,
+            "priority": 3,
+            "scene": "A child waves from the path.",
+            "to": 8800
+          }
+        ],
+        "gaps": [
+          [
+            0,
+            4000
+          ],
+          [
+            6000,
+            8800
+          ]
+        ]
+      }
+    },
+    "hash": "6f463427d4f3ed7223a29524a40717bd0485b6a9830d66c5bf18f2b38c6a3df9",
+    "status": "WAITING"
+  },
+  "submit_takes": {
+    "brief": {
+      "chain": 61997,
+      "contract": "0x1857c3d89f51ad0560909d96d4aac42dd28fc6a4",
+      "id": 0,
+      "owner": "0x592852da400e851e9a32e09b568ebc351e44fd09",
+      "peer": "0xf477712d7ca1d1dd55f5fe6062bb1505d14b4849",
+      "schema": "QuietCut/1",
+      "sheet": {
+        "cues": [
+          {
+            "focus": "The courier opens the gate.",
+            "from": 0,
+            "priority": 2,
+            "scene": "A courier in a blue hat opens the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "A bicycle rolls through the gate.",
+            "from": 500,
+            "priority": 8,
+            "scene": "A red bicycle rolls through the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "The child waves.",
+            "from": 4000,
+            "priority": 3,
+            "scene": "A child waves from the path.",
+            "to": 8800
+          }
+        ],
+        "gaps": [
+          [
+            0,
+            4000
+          ],
+          [
+            6000,
+            8800
+          ]
+        ]
+      }
+    },
+    "cut_hash": "f0f5d133cabc3011103134e974637cfb1c9c3f626dbbdca066ad8ebeccf7390d",
+    "hash": "6f463427d4f3ed7223a29524a40717bd0485b6a9830d66c5bf18f2b38c6a3df9",
+    "report": {
+      "ballot": {
+        "binding": "9aa335ddb802bb408924d2dbe8124bb6116e548eb2e96fa14515314ca571a83e",
+        "labels": {
+          "c0t0": "OK",
+          "c0t1": "OK",
+          "c1t0": "OK",
+          "c1t1": "OK",
+          "c2t0": "OK",
+          "c2t1": "OK"
+        },
+        "prompt_bytes": 1395,
+        "prompt_sha256": "818814c34593cf132149129be9967ac2e783a34f1d1b51a3cb68691ff3931907"
+      },
+      "decision": "READY",
+      "plan": {
+        "end": 8200,
+        "points": 11,
+        "timeline": [
+          {
+            "cue": 0,
+            "end": 1600,
+            "start": 0,
+            "take": 1
+          },
+          {
+            "cue": 1,
+            "end": 4000,
+            "start": 1600,
+            "take": 0
+          },
+          {
+            "cue": 2,
+            "end": 8200,
+            "start": 6000,
+            "take": 0
+          }
+        ]
+      }
+    },
+    "status": "READY",
+    "takes": [
+      [
+        {
+          "line": "A courier in a blue hat opens the gate.",
+          "ms": 2300
+        },
+        {
+          "line": "The courier opens the gate.",
+          "ms": 1600
+        }
+      ],
+      [
+        {
+          "line": "A red bicycle rolls through the gate.",
+          "ms": 2400
+        },
+        {
+          "line": "A bike rolls through the gate.",
+          "ms": 1700
+        }
+      ],
+      [
+        {
+          "line": "A child waves from the path.",
+          "ms": 2200
+        },
+        {
+          "line": "The child waves.",
+          "ms": 1300
+        }
+      ]
+    ]
+  },
+  "approve": {
+    "brief": {
+      "chain": 61997,
+      "contract": "0x1857c3d89f51ad0560909d96d4aac42dd28fc6a4",
+      "id": 0,
+      "owner": "0x592852da400e851e9a32e09b568ebc351e44fd09",
+      "peer": "0xf477712d7ca1d1dd55f5fe6062bb1505d14b4849",
+      "schema": "QuietCut/1",
+      "sheet": {
+        "cues": [
+          {
+            "focus": "The courier opens the gate.",
+            "from": 0,
+            "priority": 2,
+            "scene": "A courier in a blue hat opens the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "A bicycle rolls through the gate.",
+            "from": 500,
+            "priority": 8,
+            "scene": "A red bicycle rolls through the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "The child waves.",
+            "from": 4000,
+            "priority": 3,
+            "scene": "A child waves from the path.",
+            "to": 8800
+          }
+        ],
+        "gaps": [
+          [
+            0,
+            4000
+          ],
+          [
+            6000,
+            8800
+          ]
+        ]
+      }
+    },
+    "cut_hash": "f0f5d133cabc3011103134e974637cfb1c9c3f626dbbdca066ad8ebeccf7390d",
+    "hash": "6f463427d4f3ed7223a29524a40717bd0485b6a9830d66c5bf18f2b38c6a3df9",
+    "report": {
+      "ballot": {
+        "binding": "9aa335ddb802bb408924d2dbe8124bb6116e548eb2e96fa14515314ca571a83e",
+        "labels": {
+          "c0t0": "OK",
+          "c0t1": "OK",
+          "c1t0": "OK",
+          "c1t1": "OK",
+          "c2t0": "OK",
+          "c2t1": "OK"
+        },
+        "prompt_bytes": 1395,
+        "prompt_sha256": "818814c34593cf132149129be9967ac2e783a34f1d1b51a3cb68691ff3931907"
+      },
+      "decision": "READY",
+      "plan": {
+        "end": 8200,
+        "points": 11,
+        "timeline": [
+          {
+            "cue": 0,
+            "end": 1600,
+            "start": 0,
+            "take": 1
+          },
+          {
+            "cue": 1,
+            "end": 4000,
+            "start": 1600,
+            "take": 0
+          },
+          {
+            "cue": 2,
+            "end": 8200,
+            "start": 6000,
+            "take": 0
+          }
+        ]
+      }
+    },
+    "status": "APPROVED",
+    "takes": [
+      [
+        {
+          "line": "A courier in a blue hat opens the gate.",
+          "ms": 2300
+        },
+        {
+          "line": "The courier opens the gate.",
+          "ms": 1600
+        }
+      ],
+      [
+        {
+          "line": "A red bicycle rolls through the gate.",
+          "ms": 2400
+        },
+        {
+          "line": "A bike rolls through the gate.",
+          "ms": 1700
+        }
+      ],
+      [
+        {
+          "line": "A child waves from the path.",
+          "ms": 2200
+        },
+        {
+          "line": "The child waves.",
+          "ms": 1300
+        }
+      ]
+    ]
+  },
+  "playlist": [
+    {
+      "cue": 0,
+      "end": 1600,
+      "line": "The courier opens the gate.",
+      "start": 0,
+      "take": 1
+    },
+    {
+      "cue": 1,
+      "end": 4000,
+      "line": "A red bicycle rolls through the gate.",
+      "start": 1600,
+      "take": 0
+    },
+    {
+      "cue": 2,
+      "end": 8200,
+      "line": "A child waves from the path.",
+      "start": 6000,
+      "take": 0
+    }
+  ],
+  "finalState": {
+    "brief": {
+      "chain": 61997,
+      "contract": "0x1857c3d89f51ad0560909d96d4aac42dd28fc6a4",
+      "id": 0,
+      "owner": "0x592852da400e851e9a32e09b568ebc351e44fd09",
+      "peer": "0xf477712d7ca1d1dd55f5fe6062bb1505d14b4849",
+      "schema": "QuietCut/1",
+      "sheet": {
+        "cues": [
+          {
+            "focus": "The courier opens the gate.",
+            "from": 0,
+            "priority": 2,
+            "scene": "A courier in a blue hat opens the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "A bicycle rolls through the gate.",
+            "from": 500,
+            "priority": 8,
+            "scene": "A red bicycle rolls through the gate.",
+            "to": 4000
+          },
+          {
+            "focus": "The child waves.",
+            "from": 4000,
+            "priority": 3,
+            "scene": "A child waves from the path.",
+            "to": 8800
+          }
+        ],
+        "gaps": [
+          [
+            0,
+            4000
+          ],
+          [
+            6000,
+            8800
+          ]
+        ]
+      }
+    },
+    "cut_hash": "f0f5d133cabc3011103134e974637cfb1c9c3f626dbbdca066ad8ebeccf7390d",
+    "hash": "6f463427d4f3ed7223a29524a40717bd0485b6a9830d66c5bf18f2b38c6a3df9",
+    "report": {
+      "ballot": {
+        "binding": "9aa335ddb802bb408924d2dbe8124bb6116e548eb2e96fa14515314ca571a83e",
+        "labels": {
+          "c0t0": "OK",
+          "c0t1": "OK",
+          "c1t0": "OK",
+          "c1t1": "OK",
+          "c2t0": "OK",
+          "c2t1": "OK"
+        },
+        "prompt_bytes": 1395,
+        "prompt_sha256": "818814c34593cf132149129be9967ac2e783a34f1d1b51a3cb68691ff3931907"
+      },
+      "decision": "READY",
+      "plan": {
+        "end": 8200,
+        "points": 11,
+        "timeline": [
+          {
+            "cue": 0,
+            "end": 1600,
+            "start": 0,
+            "take": 1
+          },
+          {
+            "cue": 1,
+            "end": 4000,
+            "start": 1600,
+            "take": 0
+          },
+          {
+            "cue": 2,
+            "end": 8200,
+            "start": 6000,
+            "take": 0
+          }
+        ]
+      }
+    },
+    "status": "APPROVED",
+    "takes": [
+      [
+        {
+          "line": "A courier in a blue hat opens the gate.",
+          "ms": 2300
+        },
+        {
+          "line": "The courier opens the gate.",
+          "ms": 1600
+        }
+      ],
+      [
+        {
+          "line": "A red bicycle rolls through the gate.",
+          "ms": 2400
+        },
+        {
+          "line": "A bike rolls through the gate.",
+          "ms": 1700
+        }
+      ],
+      [
+        {
+          "line": "A child waves from the path.",
+          "ms": 2200
+        },
+        {
+          "line": "The child waves.",
+          "ms": 1300
+        }
+      ]
+    ]
+  }
+}
